@@ -1,7 +1,7 @@
 {
 	"repositories" : {
 		"github://feenkcom/gtoolkit-utility/src" : "v0.9.90",
-		"github://feenkcom/gtoolkit-phlow/src" : "v0.9.285",
+		"github://feenkcom/gtoolkit-phlow/src" : "v0.9.286",
 		"github://j-brant/SmaCC/src" : "f25ae5c14457a74253c0563362a2aa3dda7f4fb3",
 		"github://svenvc/NeoJSON/repository" : "11e274dd96dc9636cab90929937b7cd09719de7c"
 	}
